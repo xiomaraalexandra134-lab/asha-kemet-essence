@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asha Kemet Essence | Contacto & Consultoría</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- CSS Compuesto -->
+    <link rel="stylesheet" href="css/brand.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contacto.css">
+    <link rel="stylesheet" href="css/carrito.css">
+</head>
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <a href="index.html" class="brand-text">ASHA KEMET <span class="gold-text">ESSENCE</span></a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="tienda.html">Tienda</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contacto.html" class="active">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon-area">
+                <a href="#" class="cart-btn">
+                    🛒 <span id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ENCABEZADO MINIMALISTA -->
+    <section class="contact-hero">
+        <div class="contact-hero-content">
+            <span>Conectemos</span>
+            <h1>Contacto & Consultoría</h1>
+            <div class="gold-divider"></div>
+        </div>
+    </section>
+
+    <!-- PANEL PRINCIPAL DE CONTACTO -->
+    <main class="contact-layout-container">
+        
+        <!-- BLOQUE IZQUIERDO: FORMULARIO DE CONSULTAS -->
+        <section class="contact-form-wrapper">
+            <h2>Escríbenos tu Consulta</h2>
+            <p class="form-instruction-text">¿Tienes dudas sobre qué rutina es la ideal para tu tipo de rizo o piel? Envíanos un mensaje y nuestro equipo de asesoría cosmética te responderá en la brevedad posible.</p>
+            
+            <form id="brand-contact-form" action="#" method="POST">
+                <div class="contact-form-group">
+                    <label for="contact-name">Nombre Completo *</label>
+                    <input type="text" id="contact-name" name="name" required placeholder="Ej. Ana Menzas">
+                </div>
+                
+                <div class="contact-form-row">
+                    <div class="contact-form-group">
+                        <label for="contact-email">Correo Electrónico *</label>
+                        <input type="email" id="contact-email" name="email" required placeholder="ana@ejemplo.com">
+                    </div>
+                    <div class="contact-form-group">
+                        <label for="contact-phone">Número de Teléfono</label>
+                        <input type="tel" id="contact-phone" name="phone" placeholder="Ej. 315 123 4567">
+                    </div>
+                </div>
+
+                <div class="contact-form-group">
+                    <label for="contact-subject">Asunto / Tipo de Consulta *</label>
+                    <select id="contact-subject" name="subject" required>
+                        <option value="" disabled selected>Selecciona una opción</option>
+                        <option value="asesoria">Asesoría de Rutina Capilar / Facial</option>
+                        <option value="pedidos">Estado de mi Pedido en WhatsApp</option>
+                        <option value="distribucion">Alianzas y Distribución Mayorista</option>
+                    </select>
+                </div>
+
+                <div class="contact-form-group">
+                    <label for="contact-message">Tu Mensaje *</label>
+                    <textarea id="contact-message" name="message" rows="6" required placeholder="Cuéntanos en detalle las necesidades actuales de tu piel o cabello..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-send-contact">Enviar Mensaje</button>
+            </form>
+        </section>
+
+        <!-- BLOQUE DERECHO: DATOS DE CANALES COMPLEMENTARIOS -->
+        <aside class="contact-info-sidebar">
+            <div class="info-block">
+                <h3>Atención Inmediata</h3>
+                <p>Si prefieres una respuesta en tiempo real, puedes saltar directamente a nuestra línea corporativa.</p>
+                <a href="https://wa.me/573001234567" target="_blank" class="sidebar-contact-link gold-action">
+                    💬 Chat de WhatsApp Directo
+                </a>
+            </div>
+
+            <div class="info-block">
+                <h3>Comunidad & Herencia</h3>
+                <p>Síguenos e inspírate con nuestros consejos, ingredientes botánicos y rutinas diarias a través de canales digitales.</p>
+                <div class="social-links-vertical">
+                    <a href="#" class="sidebar-contact-link">✨ Instagram</a>
+                    <a href="#" class="sidebar-contact-link">🎥 TikTok</a>
+                    <a href="#" class="sidebar-contact-link">📘 Facebook</a>
+                </div>
+            </div>
+
+            <div class="info-block">
+                <h3>Horarios de Asesoría</h3>
+                <p class="schedule-text">Lunes a Viernes: 8:00 AM – 6:00 PM<br>Sábados: 9:00 AM – 2:00 PM</p>
+            </div>
+        </aside>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="main-footer">
+        <p>&copy; 2026 Asha Kemet Essence. Belleza con Propósito. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- INTERFAZ DEL CARRITO LATERAL (FASE 2) -->
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-sidebar-header">
+            <h3>Tu Colección <span id="cart-sidebar-count">(0)</span></h3>
+            <button class="close-cart-btn" id="close-cart-btn">&times;</button>
+        </div>
+        <div class="cart-sidebar-body" id="cart-items-container"></div>
+        <div class="cart-sidebar-footer">
+            <div class="cart-totals-row total-highlight">
+                <span>Total Estimado</span>
+                <strong id="cart-total">$0.00</strong>
+            </div>
+            <div class="cart-footer-actions">
+                <button class="btn btn-continue-shopping" id="continue-shopping-btn">Continuar Comprando</button>
+                <a href="checkout.html" class="btn btn-gold-action">Finalizar Compra</a>
+            </div>
+        </div>
+    </aside>
+    <div class="cart-backdrop" id="cart-backdrop"></div>
+
+    <!-- SCRIPTS -->
+    <script src="js/productos.js"></script>
+    <script src="js/carrito.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!-- Reemplaza la sección hero y agrega las nuevas secciones en tu index.html -->
+
+<!-- NUEVA COLECCIÓN (4 Productos Destacados con efecto Hover) -->
+<section class="collection-section">
+    <div class="section-title">
+        <span>Curaduría Científica y Ancestral</span>
+        <h3>Nueva Colección</h3>
+        <div class="gold-divider"></div>
+    </div>
+    
+    <div class="products-grid" id="productos-destacados">
+        <!-- Se renderiza dinámicamente con JS para mantener el código limpio -->
+        <div class="product-card-premium">
+            <div class="product-image-container">
+                <img src="img/shampoo-baobab.jpg" alt="Shampoo" loading="lazy">
+                <div class="product-action-overlay">
+                    <button class="btn-quick-add">Agregar al Carrito</button>
+                </div>
+            </div>
+            <div class="product-info">
+                <span class="product-line-tag">Línea Capilar</span>
+                <h4>Elixir de Champú de Baobab & Karité</h4>
+                <p class="product-ingredients-preview">Baobab • Karité • Moringa</p>
+                <p class="product-price">$24.99</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- INGREDIENTES ESTRELLA (Estilo Editorial) -->
+<section class="ingredients-section">
+    <div class="ingredients-container">
+        <div class="ingredients-text-side">
+            <div class="section-title alignment-left">
+                <span>Poder Botánico</span>
+                <h3>Activos Ancestrales</h3>
+            </div>
+            <p class="ingredients-intro">Fusionamos la sabiduría de la tierra Kemet con la innovación dermatológica moderna.</p>
+            
+            <ul class="ingredients-accordion">
+                <li class="ingredient-item active">
+                    <span class="ingredient-number">01</span>
+                    <div class="ingredient-details">
+                        <h5>Aceite de Baobab</h5>
+                        <p>El "Árbol de la Vida". Su aceite es un antioxidante masivo que penetra la fibra capilar afro y la piel sedienta, restaurando la elasticidad perdida.</p>
+                    </div>
+                </li>
+                <li class="ingredient-item">
+                    <span class="ingredient-number">02</span>
+                    <div class="ingredient-details">
+                        <h5>Manteca de Karité Puro</h5>
+                        <p>Protección y nutrición celular intensa que sella la humedad natural.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <div class="ingredients-visual-side">
+            <!-- Imagen macro, minimalista y artística de texturas cosméticas o botánicas -->
+            <div class="visual-frame">
+                <img src="img/textura-karite.jpg" alt="Textura Cosmética Kemet" class="fluid-img animate-float">
+            </div>
+        </div>
+    </div>
+</section>
+<!-- NAV LATERAL DEL CARRITO (TIPO ZARA) -->
+<aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-sidebar-header">
+        <h3>Tu Colección <span id="cart-sidebar-count">(0)</span></h3>
+        <button class="close-cart-btn" id="close-cart-btn" aria-label="Cerrar carrito">&times;</button>
+    </div>
+
+    <!-- Contenedor dinámico de productos -->
+    <div class="cart-sidebar-body" id="cart-items-container">
+        <!-- El JS renderizará las tarjetas aquí. Si está vacío, se mostrará lo siguiente: -->
+        <div class="cart-empty-state">
+            <p>Tu carrito está vacío.</p>
+            <a href="tienda.html" class="btn btn-outline-dark">Explorar Líneas</a>
+        </div>
+    </div>
+
+    <!-- Totales y Acciones Fijas abajo -->
+    <div class="cart-sidebar-footer">
+        <div class="cart-totals-row">
+            <span>Subtotal</span>
+            <strong id="cart-subtotal">$0.00</strong>
+        </div>
+        <div class="cart-totals-row total-highlight">
+            <span>Total Estimado</span>
+            <strong id="cart-total">$0.00</strong>
+        </div>
+        <p class="cart-shipping-notice">Impuestos y envío calculados en el checkout.</p>
+        <div class="cart-footer-actions">
+            <button class="btn btn-continue-shopping" id="continue-shopping-btn">Continuar Comprando</button>
+            <a href="checkout.html" class="btn btn-gold-action">Finalizar Compra</a>
+        </div>
+    </div>
+</aside>
+
+<!-- Capa oscura de fondo cuando el carrito esté abierto -->
+<div class="cart-backdrop" id="cart-backdrop"></div>
+<!-- En el head -->
+<link rel="stylesheet" href="css/brand.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/carrito.css"> <!-- NUEVO -->
+
+<!-- Al final del body -->
+<script src="js/productos.js"></script> <!-- Debe ir primero siempre -->
+<script src="js/carrito.js"></script>   <!-- NUEVO -->
+<script src="js/main.js"></script>
