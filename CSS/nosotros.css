@@ -1,0 +1,140 @@
+/* css/nosotros.css */
+
+/* --- Hero Refinado --- */
+.about-hero {
+    background-color: var(--color-negro, #0D0D0D);
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../img/about-hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    text-align: center;
+    color: var(--color-marfil, #FDFBF7);
+}
+
+.about-hero-content span {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--color-dorado, #D4AF37);
+    font-weight: 700;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.about-hero h1 {
+    font-family: var(--fuente-titulos, 'Cinzel', serif);
+    font-size: 3rem;
+    letter-spacing: 2px;
+}
+
+/* --- Layout Principal --- */
+.about-layout {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 20px;
+}
+
+/* Grilla Asimétrica */
+.manifesto-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 60px;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+.manifesto-image-side img {
+    width: 100%;
+    height: auto;
+    max-height: 550px;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: var(--shadow-premium, 0 10px 30px rgba(0,0,0,0.05));
+}
+
+.manifesto-text-side h2 {
+    font-family: var(--fuente-titulos, 'Cinzel', serif);
+    font-size: 2rem;
+    color: var(--color-negro, #0D0D0D);
+    margin-bottom: 25px;
+    line-height: 1.3;
+}
+
+.lead-text {
+    font-size: 1.15rem;
+    font-weight: 400;
+    color: var(--color-cacao, #2C1E18);
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.manifesto-text-side p {
+    font-family: var(--fuente-cuerpo, sans-serif);
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.manifesto-text-side blockquote {
+    font-family: var(--fuente-titulos, 'Cinzel', serif);
+    font-size: 1.1rem;
+    color: var(--color-oliva, #4A533C);
+    border-left: 3px solid var(--color-dorado, #D4AF37);
+    padding-left: 20px;
+    margin: 30px 0;
+    font-style: italic;
+}
+
+/* --- Pilares Corporativos --- */
+.pillars-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.pillar-card {
+    background-color: #FFF;
+    padding: 40px 30px;
+    border-radius: 4px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+    border-top: 3px solid transparent;
+    transition: var(--transition-smooth, all 0.3s);
+    text-align: center;
+}
+
+.pillar-card:hover {
+    transform: translateY(-5px);
+    border-top-color: var(--color-dorado, #D4AF37);
+    box-shadow: var(--shadow-premium, 0 10px 30px rgba(0,0,0,0.05));
+}
+
+.pillar-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.pillar-card h3 {
+    font-family: var(--fuente-titulos, 'Cinzel', serif);
+    font-size: 1.2rem;
+    color: var(--color-negro, #0D0D0D);
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.pillar-card p {
+    font-family: var(--fuente-cuerpo, sans-serif);
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .manifesto-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .about-hero h1 {
+        font-size: 2.2rem;
+    }
+}

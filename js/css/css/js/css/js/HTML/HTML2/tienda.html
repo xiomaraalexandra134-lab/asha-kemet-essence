@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asha Kemet Essence | Boutique Colección</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- Hojas de Estilos Compuestas -->
+    <link rel="stylesheet" href="css/brand.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/tienda.css">
+    <link rel="stylesheet" href="css/carrito.css">
+</head>
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <a href="index.html" class="brand-text">ASHA KEMET <span class="gold-text">ESSENCE</span></a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="tienda.html" class="active">Tienda</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon-area">
+                <a href="#" class="cart-btn">
+                    🛒 <span id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- BANNER DE ENCABEZADO DE TIENDA -->
+    <section class="shop-hero">
+        <div class="shop-hero-content">
+            <h1>La Boutique</h1>
+            <p>Fórmulas botánicas de alta gama diseñadas científicamente para las necesidades de la piel y el cabello afro.</p>
+        </div>
+    </section>
+
+    <!-- CONTENEDOR PRINCIPAL DE TIENDA (SISTEMA SEPHORA) -->
+    <main class="shop-layout-container">
+        
+        <!-- BARRA LATERAL DE FILTROS -->
+        <aside class="shop-filters-sidebar">
+            <!-- Barra de Búsqueda Integrada -->
+            <div class="filter-group search-group">
+                <h3>Buscar Producto</h3>
+                <div class="search-input-wrapper">
+                    <input type="text" id="shop-search-input" placeholder="Ej. Baobab, Suero, Aceite...">
+                    <span class="search-icon">🔍</span>
+                </div>
+            </div>
+
+            <!-- Filtro por Línea Primaria -->
+            <div class="filter-group">
+                <h3>Línea de Cuidado</h3>
+                <div class="filter-options">
+                    <label class="filter-label-radio">
+                        <input type="radio" name="linea-filter" value="todos" checked>
+                        <span class="custom-radio"></span> Todas las Líneas
+                    </label>
+                    <label class="filter-label-radio">
+                        <input type="radio" name="linea-filter" value="capilar">
+                        <span class="custom-radio"></span> Línea Capilar (Afro/Rizos)
+                    </label>
+                    <label class="filter-label-radio">
+                        <input type="radio" name="linea-filter" value="facial">
+                        <span class="custom-radio"></span> Línea Facial (Dermatológica)
+                    </label>
+                </div>
+            </div>
+
+            <!-- Filtro Avanzado por Necesidad o Categoría -->
+            <div class="filter-group">
+                <h3>Necesidad / Tipo</h3>
+                <div class="filter-options">
+                    <label class="filter-label-checkbox">
+                        <input type="checkbox" class="tipo-filter-cb" value="rizado">
+                        <span class="custom-checkbox"></span> Cabello Rizado / Afro
+                    </label>
+                    <label class="filter-label-checkbox">
+                        <input type="checkbox" class="tipo-filter-cb" value="seco">
+                        <span class="custom-checkbox"></span> Cabello Seco / Dañado
+                    </label>
+                    <label class="filter-label-checkbox">
+                        <input type="checkbox" class="tipo-filter-cb" value="todas">
+                        <span class="custom-checkbox"></span> Todo tipo de Piel
+                    </label>
+                </div>
+            </div>
+            
+            <!-- Resumen de estado -->
+            <div class="filters-summary">
+                <p id="products-found-text">Cargando catálogo...</p>
+                <button id="reset-filters-btn" class="btn-link-reset">Limpiar Filtros</button>
+            </div>
+        </aside>
+
+        <!-- GRILLA DE PRODUCTOS -->
+        <section class="shop-products-wrapper">
+            <div class="products-grid" id="shop-products-grid">
+                <!-- Se inyecta dinámicamente mediante js/filtros.js -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="main-footer">
+        <p>&copy; 2026 Asha Kemet Essence. Belleza con Propósito. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- INTERFAZ DEL CARRITO LATERAL (FASE 2) -->
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-sidebar-header">
+            <h3>Tu Colección <span id="cart-sidebar-count">(0)</span></h3>
+            <button class="close-cart-btn" id="close-cart-btn">&times;</button>
+        </div>
+        <div class="cart-sidebar-body" id="cart-items-container"></div>
+        <div class="cart-sidebar-footer">
+            <div class="cart-totals-row total-highlight">
+                <span>Total Estimado</span>
+                <strong id="cart-total">$0.00</strong>
+            </div>
+            <div class="cart-footer-actions">
+                <button class="btn btn-continue-shopping" id="continue-shopping-btn">Continuar Comprando</button>
+                <a href="checkout.html" class="btn btn-gold-action">Finalizar Compra</a>
+            </div>
+        </div>
+    </aside>
+    <div class="cart-backdrop" id="cart-backdrop"></div>
+
+    <!-- VINCULACIÓN DE LOGICA ESTRUCTURADA -->
+    <script src="js/productos.js"></script>
+    <script src="js/carrito.js"></script>
+    <script src="js/filtros.js"></script>
+</body>
+</html>

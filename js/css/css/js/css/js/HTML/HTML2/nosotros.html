@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asha Kemet Essence | Nuestra Historia</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- CSS Compuesto -->
+    <link rel="stylesheet" href="css/brand.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/nosotros.css">
+    <link rel="stylesheet" href="css/carrito.css">
+</head>
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <a href="index.html" class="brand-text">ASHA KEMET <span class="gold-text">ESSENCE</span></a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="tienda.html">Tienda</a></li>
+                    <li><a href="nosotros.html" class="active">Nosotros</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon-area">
+                <a href="#" class="cart-btn">
+                    🛒 <span id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO NARRATIVO REFINADO -->
+    <section class="about-hero">
+        <div class="about-hero-content">
+            <span>Honrando Nuestras Raíces</span>
+            <h1>Nuestra Historia</h1>
+            <div class="gold-divider"></div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN MANIFIESTO (BLOQUE ASIMÉTRICO) -->
+    <main class="about-layout">
+        <section class="manifesto-grid">
+            <div class="manifesto-image-side">
+                <!-- Se sugiere colocar una fotografía macro/editorial de alta calidad de una mujer afro -->
+                <img src="img/historia-raiz.jpg" alt="Herencia y Belleza Afro Asha Kemet" loading="lazy">
+            </div>
+            <div class="manifesto-text-side">
+                <h2>Ciencia Moderna, Sabiduría Ancestral</h2>
+                <p class="lead-text">Asha Kemet Essence nace de un propósito profundo: redefinir el cuidado capilar y dermatológico de la comunidad afro a través de la fusión perfecta entre la riqueza botánica de la tierra de Kemet y la alta innovación de la ciencia cosmética.</p>
+                <p>Nuestras fórmulas no son creadas al azar. Estudiamos las necesidades específicas de las hebras rizadas y las pieles ricas en melanina, que exigen altos niveles de nutrición, retención de humedad y antioxidantes masivos.</p>
+                <blockquote>
+                    "No solo creamos productos de belleza; preservamos y celebramos una herencia viva, devolviendo la fuerza y la salud natural a tu piel y tu cabello."
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE PILARES CORPORATIVOS (MISIÓN, VISIÓN, VALORES) -->
+        <section class="pillars-section">
+            <div class="pillar-card">
+                <div class="pillar-icon">🤎</div>
+                <h3>Nuestra Misión</h3>
+                <p>Proveer soluciones cosméticas dermatológicas y botánicas de alta gama especializadas en el cuidado afro, promoviendo la aceptación, la salud capilar y el empoderamiento cultural.</p>
+            </div>
+
+            <div class="pillar-card">
+                <div class="pillar-icon">💛</div>
+                <h3>Nuestra Visión</h3>
+                <p>Ser reconocidos internacionalmente como el referente premium de cosmética capilar y facial afro, liderando el mercado con fórmulas científicamente respaldadas y de origen ético.</p>
+            </div>
+
+            <div class="pillar-card">
+                <div class="pillar-icon">💚</div>
+                <h3>Nuestra Filosofía</h3>
+                <p>Creemos en la belleza con propósito. Seleccionamos de forma sostenible activos como el Baobab, Karité y Marula para nutrir respetando la naturaleza y tu salud biológica.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="main-footer">
+        <p>&copy; 2026 Asha Kemet Essence. Belleza con Propósito. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- INTERFAZ DEL CARRITO LATERAL (FASE 2) -->
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-sidebar-header">
+            <h3>Tu Colección <span id="cart-sidebar-count">(0)</span></h3>
+            <button class="close-cart-btn" id="close-cart-btn">&times;</button>
+        </div>
+        <div class="cart-sidebar-body" id="cart-items-container"></div>
+        <div class="cart-sidebar-footer">
+            <div class="cart-totals-row total-highlight">
+                <span>Total Estimado</span>
+                <strong id="cart-total">$0.00</strong>
+            </div>
+            <div class="cart-footer-actions">
+                <button class="btn btn-continue-shopping" id="continue-shopping-btn">Continuar Comprando</button>
+                <a href="checkout.html" class="btn btn-gold-action">Finalizar Compra</a>
+            </div>
+        </div>
+    </aside>
+    <div class="cart-backdrop" id="cart-backdrop"></div>
+
+    <!-- SCRIPTS -->
+    <script src="js/productos.js"></script>
+    <script src="js/carrito.js"></script>
+</body>
+</html>

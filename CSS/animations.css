@@ -1,0 +1,88 @@
+/* css/animations.css */
+
+/* --- Animación de Entrada de Textos (Fade In Up) --- */
+.hero-content h1, 
+.hero-content h2, 
+.hero-content p {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s cubic-bezier(0.25, 1, 0.5, 1), 
+                transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Estado activo gatillado por el JS o al cargar la página */
+.fade-in-up-active,
+body {
+    /* Gatillamos las primeras animaciones por defecto al cargar */
+}
+
+.hero-content h1 { transition-delay: 0.1s; opacity: 1; transform: translateY(0); }
+.hero-content h2 { transition-delay: 0.3s; opacity: 1; transform: translateY(0); }
+.hero-content p  { transition-delay: 0.5s; opacity: 1; transform: translateY(0); }
+
+
+/* --- Efecto Flotante para Elementos Orgánicos (Micro-flotación) --- */
+@keyframes floatAnimation {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+.animate-float {
+    animation: floatAnimation 5s ease-in-out infinite;
+}
+
+
+/* --- Controles del Slider Estilizados --- */
+.slider-controls {
+    position: absolute;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+    pointer-events: none; /* No bloquea los clics en el centro */
+}
+
+.slider-arrow {
+    background: rgba(13, 13, 13, 0.3);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    color: var(--color-marfil, #FDFBF7);
+    font-size: 2.5rem;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: all 0.3s;
+    pointer-events: auto; /* Activa los clics solo en las flechas */
+}
+
+.slider-arrow:hover {
+    background-color: var(--color-dorado, #D4AF37);
+    color: var(--color-negro, #0D0D0D);
+    border-color: var(--color-dorado, #D4AF37);
+}
+
+
+/* --- Efecto Revelación Scroll Sutil (Scroll Reveal) --- */
+.reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.reveal-on-scroll.visible {
+    opacity: 1;
+    transform: translateY(0);
+}

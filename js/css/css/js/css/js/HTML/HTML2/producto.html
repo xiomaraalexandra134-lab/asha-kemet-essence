@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asha Kemet Essence | Detalle de Producto</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <!-- CSS Compuesto -->
+    <link rel="stylesheet" href="css/brand.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/producto.css">
+    <link rel="stylesheet" href="css/carrito.css">
+</head>
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <a href="index.html" class="brand-text">ASHA KEMET <span class="gold-text">ESSENCE</span></a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="tienda.html">Tienda</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon-area">
+                <a href="#" class="cart-btn">
+                    🛒 <span id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- VOLVER A LA TIENDA -->
+    <div class="breadcrumb-nav">
+        <div class="container-inner">
+            <a href="tienda.html" class="back-to-shop">← Volver al catálogo</a>
+        </div>
+    </div>
+
+    <!-- CONTENEDOR PRINCIPAL DEL PRODUCTO (ESTRUCTURA EDITORIAL) -->
+    <main class="product-detail-container" id="product-detail-view">
+        <!-- Error State Inicial por si no se encuentra el ID -->
+        <div class="product-loading-state" id="product-status-message">
+            <p>Cargando la esencia del producto...</p>
+        </div>
+
+        <div class="product-detail-grid hidden" id="main-product-content">
+            <!-- BLOQUE IZQUIERDO: VISUAL DE IMPACTO -->
+            <div class="product-gallery-panel">
+                <div class="image-display-frame">
+                    <img id="detail-product-img" src="" alt="Cargando...">
+                </div>
+            </div>
+
+            <!-- BLOQUE DERECHO: DATOS Y FORMULARIO DE COMPRA -->
+            <div class="product-meta-panel">
+                <span class="product-badge" id="detail-product-line">LÍNEA</span>
+                <h1 id="detail-product-title">Nombre del Producto</h1>
+                <p class="product-price-display" id="detail-product-price">$0.00</p>
+                
+                <div class="product-short-description">
+                    <h3>Beneficios Clave</h3>
+                    <p id="detail-product-benefits">Cargando descripción detallada del activo...</p>
+                </div>
+
+                <!-- SELECTOR DE CANTIDAD Y ACCIÓN -->
+                <div class="purchase-action-box">
+                    <div class="qty-counter-wrapper">
+                        <button class="qty-control-btn" id="decrease-qty-btn">-</button>
+                        <input type="text" id="purchase-qty-input" value="1" readonly>
+                        <button class="qty-control-btn" id="increase-qty-btn">+</button>
+                    </div>
+                    <button class="btn btn-gold-purchase" id="add-to-cart-action-btn">Agregar a mi Colección</button>
+                </div>
+
+                <!-- PANELES DE ACORDEÓN (INFORMACIÓN CIENTÍFICA / BOTÁNICA) -->
+                <div class="accordion-specs-container">
+                    <details class="spec-tab" open>
+                        <summary>Modo de Uso</summary>
+                        <div class="tab-content">
+                            <p id="detail-product-usage">Instrucciones detalladas de aplicación.</p>
+                        </div>
+                    </details>
+                    
+                    <details class="spec-tab">
+                        <summary>Ingredientes Estrella</summary>
+                        <div class="tab-content">
+                            <p id="detail-product-star-ingredients">Activos principales.</p>
+                        </div>
+                    </details>
+
+                    <details class="spec-tab">
+                        <summary>Fórmula Completa (INCI)</summary>
+                        <div class="tab-content font-italic">
+                            <p id="detail-product-full-ingredients">Lista completa de compuestos.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="main-footer">
+        <p>&copy; 2026 Asha Kemet Essence. Belleza con Propósito. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- INTERFAZ DEL CARRITO LATERAL (FASE 2) -->
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-sidebar-header">
+            <h3>Tu Colección <span id="cart-sidebar-count">(0)</span></h3>
+            <button class="close-cart-btn" id="close-cart-btn">&times;</button>
+        </div>
+        <div class="cart-sidebar-body" id="cart-items-container"></div>
+        <div class="cart-sidebar-footer">
+            <div class="cart-totals-row total-highlight">
+                <span>Total Estimado</span>
+                <strong id="cart-total">$0.00</strong>
+            </div>
+            <div class="cart-footer-actions">
+                <button class="btn btn-continue-shopping" id="continue-shopping-btn">Continuar Comprando</button>
+                <a href="checkout.html" class="btn btn-gold-action">Finalizar Compra</a>
+            </div>
+        </div>
+    </aside>
+    <div class="cart-backdrop" id="cart-backdrop"></div>
+
+    <!-- SCRIPTS EN ORDEN DE DEPENDENCIAS -->
+    <script src="js/productos.js"></script>
+    <script src="js/carrito.js"></script>
+    <script src="js/producto.js"></script>
+</body>
+</html>

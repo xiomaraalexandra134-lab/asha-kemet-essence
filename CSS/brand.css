@@ -1,0 +1,18 @@
+/* css/brand.css */
+:root {
+    /* Paleta de Colores Exclusiva */
+    --color-negro: #0D0D0D;      /* Negro profundo */
+    --color-cacao: #2C1E18;      /* Café cacao rico */
+    --color-dorado: #D4AF37;     /* Dorado premium */
+    --color-marfil: #FDFBF7;     /* Marfil suave */
+    --color-oliva: #4A533C;      /* Verde oliva botánico */
+    --color-gris-claro: #F5F5F5;
+    
+    /* Tipografías */
+    --fuente-titulos: 'Cinzel', serif;
+    --fuente-cuerpo: 'Lato', sans-serif;
+    
+    /* Efectos y Transiciones */
+    --shadow-premium: 0 10px 30px rgba(0, 0, 0, 0.05);
+    --transition-smooth: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}

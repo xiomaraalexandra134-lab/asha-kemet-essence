@@ -1,0 +1,302 @@
+/* css/tienda.css */
+
+/* --- Cabecera de la Tienda --- */
+.shop-hero {
+    background-color: var(--color-cacao, #2C1E18);
+    color: var(--color-marfil, #FDFBF7);
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 2px solid var(--color-dorado, #D4AF37);
+}
+
+.shop-hero h1 {
+    font-family: var(--fuente-titulos, 'Cinzel', serif);
+    font-size: 2.5rem;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.shop-hero p {
+    font-family: var(--fuente-cuerpo, sans-serif);
+    max-width: 600px;
+    margin: 0 auto;
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+/* --- Layout Principal --- */
+.shop-layout-container {
+    max-width: 1300px;
+    margin: 50px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 40px;
+}
+
+/* --- Filtros Estilo Sephora --- */
+.shop-filters-sidebar {
+    background-color: #FFF;
+    padding: 30px 25px;
+    border-radius: 4px;
+    box-shadow: var(--shadow-premium, 0 10px 30px rgba(0,0,0,0.05));
+    height: fit-content;
+    position: sticky;
+    top: 100px;
+}
+
+.filter-group {
+    margin-bottom: 35px;
+}
+
+.filter-group h3 {
+    font-family: var(--fuente-titulos, 'Cinzel', serif);
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--color-negro, #0D0D0D);
+    margin-bottom: 15px;
+    border-bottom: 1px solid #EEE;
+    padding-bottom: 8px;
+}
+
+/* Buscador */
+.search-input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+#shop-search-input {
+    width: 100%;
+    padding: 12px 35px 12px 15px;
+    border: 1px solid #DDD;
+    font-family: var(--fuente-cuerpo, sans-serif);
+    font-size: 0.9rem;
+    border-radius: 2px;
+    transition: border-color 0.3s;
+}
+
+#shop-search-input:focus {
+    outline: none;
+    border-color: var(--color-dorado, #D4AF37);
+}
+
+.search-icon {
+    position: absolute;
+    right: 12px;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+/* Inputs Premium Opciones */
+.filter-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.filter-label-radio, .filter-label-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+    color: #444;
+    cursor: pointer;
+    user-select: none;
+}
+
+.filter-label-radio input, .filter-label-checkbox input {
+    display: none; /* Escondemos el nativo para hacer el customizado */
+}
+
+/* Customizadores Visuales */
+.custom-radio, .custom-checkbox {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #BBB;
+    display: inline-block;
+    transition: all 0.2s;
+}
+
+.custom-radio { border-radius: 50%; }
+.custom-checkbox { border-radius: 2px; }
+
+input:checked + .custom-radio {
+    border-color: var(--color-dorado, #D4AF37);
+    background-color: var(--color-dorado, #D4AF37);
+    box-shadow: inset 0 0 0 3px #FFF;
+}
+
+input:checked + .custom-checkbox {
+    border-color: var(--color-oliva, #4A533C);
+    background-color: var(--color-oliva, #4A533C);
+    box-shadow: inset 0 0 0 2px #FFF;
+}
+
+.filters-summary {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #EEE;
+    text-align: center;
+}
+
+#products-found-text {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.btn-link-reset {
+    background: none;
+    border: none;
+    font-size: 0.85rem;
+    color: var(--color-cacao, #2C1E18);
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* --- Grilla de Productos Cosméticos --- */
+.shop-products-wrapper {
+    flex: 1;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Tarjeta de Producto Premium */
+.product-card-premium {
+    background-color: #FFF;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+    display: flex;
+    flex-direction: column;
+    transition: var(--transition-smooth, all 0.3s ease);
+}
+
+.product-card-premium:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(44, 30, 24, 0.08);
+}
+
+.product-image-container {
+    position: relative;
+    width: 100%;
+    padding-top: 115px; /* Proporción elegante */
+    background-color: #FDFBF7;
+    overflow: hidden;
+}
+
+.product-image-container img {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.product-card-premium:hover .product-image-container img {
+    transform: scale(1.06);
+}
+
+/* Capa de Acción Rápida */
+.product-action-overlay {
+    position: absolute;
+    bottom: 0; left: 0; width: 100%;
+    padding: 15px;
+    background: linear-gradient(to top, rgba(13,13,13,0.4), transparent);
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+    display: flex;
+    justify-content: center;
+    z-index: 2;
+}
+
+.product-card-premium:hover .product-action-overlay {
+    transform: translateY(0);
+}
+
+.btn-quick-add {
+    background-color: var(--color-marfil, #FDFBF7);
+    color: var(--color-negro, #0D0D0D);
+    border: none;
+    padding: 10px 20px;
+    font-family: var(--fuente-cuerpo, sans-serif);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: all 0.2s;
+}
+
+.btn-quick-add:hover {
+    background-color: var(--color-dorado, #D4AF37);
+    color: var(--color-negro, #0D0D0D);
+}
+
+/* Detalles Informativos */
+.product-info {
+    padding: 25px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.product-line-tag {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--color-oliva, #4A533C);
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.product-info h4 {
+    font-family: var(--fuente-titulos, 'Cinzel', serif);
+    font-size: 1.05rem;
+    color: var(--color-negro, #0D0D0D);
+    margin-bottom: 6px;
+    line-height: 1.4;
+    font-weight: 700;
+}
+
+.product-ingredients-preview {
+    font-size: 0.8rem;
+    color: #777;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.product-price {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--color-cacao, #2C1E18);
+    border-top: 1px solid #F5F1EA;
+    padding-top: 12px;
+    margin-top: auto;
+}
+
+/* Estado de Búsqueda No Encontrado */
+.no-results-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 60px 20px;
+    color: #666;
+}
+
+/* --- Adaptabilidad Móvil --- */
+@media (max-width: 992px) {
+    .shop-layout-container {
+        grid-template-columns: 1fr;
+    }
+    .shop-filters-sidebar {
+        position: static;
+        width: 100%;
+    }
+}
